@@ -2,10 +2,10 @@
 
 # Hey, I'm Codezen Regmi 👋
 
-**Entrepreneur from Kathmandu, Nepal 🇳🇵**<br>
-Founder of **Creovel** & **Meme Survival** · building AI products since Grade 10
+**Codezen Regmi (Pranjal Regmi), entrepreneur from Kathmandu, Nepal 🇳🇵**<br>
+Founder of **Creovel**, **SupaCapital** & **Meme Survival** · building AI products since Grade 10
 
-[**Portfolio**](https://codezenregmi.github.io) · [Instagram](https://www.instagram.com/codezenregmi/) · [LinkedIn](https://www.linkedin.com/in/pranjal-regmi-5b6394311/)
+[**codezenregmi.dev**](https://codezenregmi.dev) · [Instagram](https://www.instagram.com/codezenregmi/) · [LinkedIn](https://www.linkedin.com/in/pranjal-regmi-5b6394311/)
 
 <!--LOCAL-TIME:START-->
 🕓 **4:19 PM** in Kathmandu (NPT, UTC+5:45) · 📅 Day **239** of becoming a billionaire before 2045<br>
@@ -21,7 +21,9 @@ Founder of **Creovel** & **Meme Survival** · building AI products since Grade 1
 | Project | What it is |
 |---|---|
 | **Creovel** | In stealth. My biggest project yet. |
-| **[BolaBabu](https://codezenregmi.github.io/#bolababu)** | An AI that teaches kids Nepali by talking with them. Pitched to Silicon Valley VC David Hornik. |
+| **[SupaCapital](https://supacapital.net/)** | Helps founders find and reach the right investors, with no middleman. **45K+ impressions** on the LinkedIn launch post. |
+| **[Upahar Samaj](https://www.upaharsamaj.com/)** | A place to give things away for free to people nearby in Nepal. |
+| **[BolaBabu](https://codezenregmi.dev/#bolababu)** | An AI that teaches kids Nepali by talking with them. Pitched to Silicon Valley VC David Hornik. |
 | **[Meme Survival](https://www.memesurvival.com/)** | A browser zombie shooter starring meme characters. **5M visits in 21 hours.** |
 
 ### 🧪 Shipped before
